@@ -10,3 +10,9 @@ Welcome to the meta-notes wiki!
 Google drive might be a better option for this.  Then again, maybe not.
 
 
+=== 3-d printing
+
+What about neural implants & holograms/holodecks for simulation.
+Do we really live in a 3-D world?
+
+
