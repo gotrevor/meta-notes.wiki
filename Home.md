@@ -7,6 +7,7 @@ Welcome to the meta-notes wiki!
 * Minimal energy expenditure mapping cross Domains.
 * The prodogy
   * Did so well, that the principal had to dig out the test from the back to figure out even where to refer this young one.  The young one's task, so it turned out, was to be sent to Earth.  "Let's see what he will do there."
+* Types of life?  "Oh, it's just another FUCKer."  Through it on the pile with all the others.
 
 Google drive might be a better option for this.  Then again, maybe not.
 
