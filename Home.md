@@ -5,7 +5,8 @@ Welcome to the meta-notes wiki!
   * Voyager was to be delayed, because the details of the outside surrounding had yet to be calculated.
 * Samsara / Nirvana split
 * Minimal energy expenditure mapping cross Domains.
-
+* The prodogy
+  * Did so well, that the principal had to dig out the test from the back to figure out even where to refer this young one.  The young one's task, so it turned out, was to be sent to Earth.  "Let's see what he will do there."
 
 Google drive might be a better option for this.  Then again, maybe not.
 
